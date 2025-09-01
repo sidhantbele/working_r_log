@@ -1,0 +1,12 @@
+{
+    "files.associations": {
+        "i2cdev.h": "c",
+        "modbus.h": "c",
+        "atomic": "c",
+        "cstddef": "c",
+        "type_traits": "c",
+        "inttypes.h": "c",
+        "log_web.h": "c",
+        "log_webhook.h": "c"
+    }
+}
